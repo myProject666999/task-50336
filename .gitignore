@@ -1,3 +1,6 @@
+*.o
+test_correctness
+bench_runner
 .env
 .env.*
 *.pem
